@@ -32,7 +32,7 @@ export default function LoginPage({ onLogin }) {
           <div className="inline-flex items-center justify-center w-20 h-20 mb-4 rounded-full bg-blue-600/20 border border-blue-500/30">
             <LogIn className="w-10 h-10 text-blue-400" />
           </div>
-          <h1 className="text-3xl font-bold text-white mb-2">مرحباً بك في الإسكندرية</h1>
+          <h1 className="text-3xl font-bold text-white mb-2">مرحباً بك في أطلس الإسكندرية</h1>
           <p className="text-slate-400">سجل الدخول لاستكشاف الخريطة التفاعلية</p>
         </div>
 
